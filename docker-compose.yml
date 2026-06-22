@@ -1,0 +1,9 @@
+services:
+  tg-sentry-bot:
+    container_name: tg-sentry-bot           # 容器名，可自定义
+    image: ghcr.io/merlin-node/tg-sentry-bot:latest
+    restart: unless-stopped
+    env_file:
+     - .env
+    volumes:
+     - ./data:/app/data
